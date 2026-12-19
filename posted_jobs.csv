@@ -1,4 +1,58 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Principal Solutions Architect,Full-time,,6 - 10 Years,"Medellín, Antioquia, Colombia",Information Technology,2026-12-19,2027-03-19,"AI Integrations Solutions Architect About the client Our client is a leading global cybersecurity company. Its Digital Transformation Office is building the company's internal AI platform, with an AI-native way of working and security built into everything it ships. About the role You will own, end to end, how systems connect to the client's core AI platforms. You will set the architecture for MCP servers, agent workflows and data integrations, then take them to production, governed and adopted. This is a senior technical lead role at Principal / Staff level for someone who can both design the target state and deliver it across teams, reporting to the Senior Director of AI Engineering & Architecture. What you'll deliver in your first 90 days.
+• A reference architecture and target-state roadmap for AI integrations across Claude, MCP, Snowflake, n 8 n and core Saa S (Salesforce, Atlassian, Microsoft 365, Slack).
+• A single register of every first-party and third-party MCP and agent integration, with owner, data classification, permissions, risk tier and lifecycle status.
+• A working release cadence across engineering, security, data platform and go-to-market operations: intake, prioritization, dependencies, release gates, sign-off and reporting.
+• A connector evaluation model built into delivery, so approval is a clear path with defined criteria and turnaround, not a bottleneck.
+• Two production integrations shipped end to end as proof of the pattern, with measured cost, reliability and adoption. What you'll do Architecture
+• Set secure, scalable patterns for MCPs, agent orchestration and data access, with least privilege, auditability and containment built in.
+• Make and document build, buy or adopt decisions for platforms, infrastructure and third-party connectors.
+• Lead design and security reviews, and define reliability, latency, cost and observability standards. Technical program management
+• Own the integration portfolio roadmap, sequencing, capacity, risks and dependencies.
+• Turn business demand into prioritized delivery plans with clear scope, acceptance criteria and reporting.
+• Manage release readiness, change control, production sign-off, post-implementation reviews and vendor capacity. Technical leadership
+• Stay hands-on: review designs, code and configurations, unblock engineers and prototype when needed.
+• Mentor engineers on integration design, evaluation and operational ownership.
+• Define quality measures for accuracy, reliability, cost and adoption, with Security, Legal and Data Governance controls built in. What's out of scope
+• Line management: this is technical leadership only.
+• Owning the business domain: domain teams own definitions and processes; you own the integration and AI layer. How the team works
+• AI-native: Claude, Claude Code and Cowork are the default way of building.
+• Security first: least privilege, auditability and change control apply to everything shipped internally.
+• Working in the open: design notes in Confluence, work tracked in Jira and decisions written down. Tech environment Claude
+• MCP
+• Agent orchestration
+• Snowflake
+• n 8 n
+• Python
+• SQL
+• Salesforce
+• Atlassian
+• Microsoft 365
+• Slack Requirements Required
+• 10+ years across software, data or solutions architecture, including 3+ years leading cross-team technical delivery.
+• A proven record designing and shipping production integrations on API, event-driven or agent-based architectures.
+• Working knowledge of MCP or comparable tool-calling and agent integration patterns, and the security model around them.
+• Strong grounding in identity, access and audit design: OAuth/SSO, least privilege, service accounts and logging.
+• Technical program management skills: roadmapping, dependency and risk management, stakeholder reporting and vendor management.
+• Strong Python and SQL, enough to review and prototype.
+• Experience with a cloud data platform (Snowflake preferred) and enterprise Saa S data models (Salesforce preferred).
+• Clear written communication: able to produce a design document, a risk assessment and an executive brief in the same week.
+• Advanced English and at least 4 hours of daily overlap with US Eastern Time. Nice to have
+• Workflow and agent orchestration platforms such as n 8 n or Bedrock Agent Core.
+• Enterprise LLM platform governance: usage controls, cost attribution, and model and connector approval.
+• A cybersecurity or regulated-industry background.
+• Snowflake Cortex (Analyst, Agents, Search) and semantic layer experience.
+• Evaluation methods for LLM-powered systems. Benefits
+• 100% remote role
+• Full-time position at Principal / Staff level
+• Work on the client's internal AI platform with an AI-native team
+• On-site in Medellin with Parking",http://rocaalliances.com/careers,https://gt.linkedin.com/company/business-solutions-roca-alliances,Roca Alliances,https://media.licdn.com/dms/image/v2/D4E0BAQHo3xbi0FQAng/company-logo_200_200/company-logo_200_200/0/1704726591408/cross_border_solutions_roca_alliances_logo?e=2147483647&v=beta&t=msWg5PGqusgS8zkR4ODfOdidLLOWnVKH9-C3pA3Fedk,,,,http://rocaalliances.com/,,"At Roca Alliances, we aim to inspire businesses to outsource/nearshore to Latin America, fostering growth and scalability. Building upon our 15+ years of expertise, we have evolved into a trusted strategic partner for our clients.
+
+Our dedication is to provide best-of-industry enhanced demand generation, content syndication, setting up multidisciplinary cross-border teams, and proprietary build-operate-and-transfer services.
+
+We strive to be catalysts for pipeline amplification, employing thoroughly tested demand-generation strategies that lie at the heart of our excellence. Our cross-border teams profoundly understand international markets, empowering businesses to scale their operations seamlessly from a strategic location.
+
+Embracing our motto, 'Inspire to outsource/Nearshore to Latin America,' we are committed to delivering exceptional service and cultivating enduring relationships with our clients. Through this mission, we aim to drive businesses' success and expansion as they entrust us with their demand generation strategies and navigate the complexities of cross-border collaboration, elevating their operations to new heights.",https://co.linkedin.com/jobs/view/principal-solutions-architect-at-roca-alliances-4502243551,2027-03-19,
 Jefe de Marketing & Trade Marketing BIC,Full-time,,,"Ciudad Bolivar, Distrito Capital, Colombia",Administration & Operations,2026-12-17,2027-03-19,"Una estrategia bien pensada solo genera resultados cuando llega al mercado y se ejecuta con precisión. Si te motiva liderar el marketing de principio a fin y conectar la visión del proveedor con la del distribuidor, esta oportunidad es para ti. Buscamos un/a Jefe de Marketing & Trade Marketing BICque vele por que la estrategia, tanto del proveedor como del distribuidor, se planee, ejecute y evalúe a nivel nacional. Principales funciones: Plan de marketing: desarrollar y ejecutar el plan de marketing por marca. Presupuesto: administrar el presupuesto de inversión. Eventos de marca: planear y ejecutar los eventos de marca. Portafolio: administrar y hacer seguimiento al portafolio por canal y cliente. Buscamos a un/aprofesional en carreras de mercadeo, administración de empresas o afines, con visión estratégica y capacidad para llevar la planeación a la ejecución y la evaluación.¡Postúlate y haz parte de nuestro equipo!",http://www.altipal.com.co/careers,https://co.linkedin.com/company/altipalsas,Altipal S.A.S,https://media.licdn.com/dms/image/v2/C560BAQFuqFdVvXwj9Q/company-logo_200_200/company-logo_200_200/0/1630643072072/altipalsas_logo?e=2147483647&v=beta&t=opGz9m38M-a898pm3hKdJMaHHpq8F8MW9vE1eexy8lE,,,,http://www.altipal.com.co,,"Por 60 años hemos trabajado en la comercialización y distribución de marcas líderes en el mercado, acompañados de un equipo de gente extraordinaria, apasionada, comprometida y emprendedora.
 
 Queremos seguir contando con profesionales que aporten al crecimiento y bienestar de los 1.500 colaboradores que forman parte de la familia Altipal S.A.S",https://co.linkedin.com/jobs/view/jefe-de-marketing-trade-marketing-bic-at-altipal-s-a-s-4501880919,2027-03-19,
@@ -6239,18 +6293,3 @@ Bring us into your stack and your standards, and our engineers extend your team.
 Bootstrapped since 2009, profitable since day one, and studied at Harvard Business School. Let's discuss what you're building →",https://co.linkedin.com/jobs/view/senior-devsecops-engineer-remote-work-at-bairesdev-4502945603,2027-03-19,"96.000,00 US$
  -
  192.000,00 US$"
-Mid-level SDET Engineer ID100771,Full-time,Bachelor's Degree,3 - 5 Years,"Barranquilla, Atlántico, Colombia",Software Development,2026-12-09,2027-03-19,"Agile Engine is an Inc. 5000 company that creates award-winning software for Fortune 500 brands and trailblazing startups across 17+ industries. We rank among the leaders in areas like application development and AI/ML, and our people-first culture has earned us multiple Best Place to Work awards. WHY JOIN USIf you're looking for a place to grow, make an impact, and work with people who care, we'd love to meet you! ABOUT THE ROLEWe are looking for a Software Development Engineer in Test (SDET)to build regression automation and perform manual and automated testing for an AI-powered procurement platform. The mandatory requirements are Type Script, Gherkin for BDD, 3+ years of experience in software QA, 3+ years of experience in automated testing, and upper-intermediate English. WHAT YOU WILL DO- Build regression automation scripts that support app functionality.- Manually test software for validation and accuracy based on a defined set of criteria.- Execute smoke, regression, integration, performance, and other testing types to ensure the proper behavior of software.- Record detailed documentation of feature behavior.- Record pass/fail conditions of tests and correlate failures to bug identification.- Identify and escalate any risks to the quality of the product or the process.- Collaborate with the product team to ensure quality throughout the SDLC and product release cycles.- Collaborate with customer-facing teams to incorporate user feedback into the testing strategy.- Participate in refinement and effort estimations to promote accurate planning.- Utilize Git Hub to maintain automation repositories, run custom scripts, and facilitate automated quality practices.- Participate in an on-call rotation. MUST HAVES-3+ years of experience in a software quality assurance role.-3+ years of experience in automated testing.- Strong written and verbal communication skills.- A mindset focused on holistic quality.- Experience with automated testing frameworks such as Jest, Playwright, Postman, JMeter, or any other object-oriented-based automated testing framework.- Experience with programming languages such as Java Script and Type Script.- Experience writing and working with Gherkin for behavior-driven development.- Experience with prompt engineering and harness engineering.- Experience building Agentic skills focused on Quality Engineering.- Upper-intermediate English level. NICE TO HAVES- Experience with testing support functionalities such as Git Hub Actions, Lambda Test, Send Grid, Datadog, and Pager Duty.- Proficiency in SQL.- Experience with Ruby on Rails and backend development.- Understanding of quality management systems and quality control processes.- Background in data-based testing and/or security-based testing.- A degree in Computer Science, Engineering, or other relevant experience. PERKS AND BENEFITS-Professional growth: Mentorship, Tech Talks, and personalized growth roadmaps.-Competitive compensation: USD-based pay with education, fitness, and team activity budgets.-Exciting projects: Modern solutions with Fortune 500 and top product companies.-Flextime: Flexible schedule with remote and office options.",https://agileengine.com/?utm_source=LinkedIn_ListingPlatform&utm_medium=listing_platform&utm_campaign=&utm_content=&utm_term=,https://www.linkedin.com/company/agileengine,AgileEngine,https://media.licdn.com/dms/image/v2/D4D0BAQEV7XPrwqjYLg/company-logo_200_200/company-logo_200_200/0/1693840967446/agileengine_logo?e=2147483647&v=beta&t=IopVaeQHJ_NrnAe4jhkhrwC1o4S5LlKGLJiTJxEObv8,Software Development,2010,Privately Held,https://agileengine.com/?utm_source=LinkedIn_ListingPlatform&utm_medium=listing_platform&utm_campaign=&utm_content=&utm_term=,"Boca Raton, Florida","AgileEngine is a digital consultancy offering top-1% tech talent across 15+ countries. We’ve helped 300+ clients in 17+ industries — from VC-backed startups to Fortune 500 brands — build software that solves real-world problems and drives measurable impact. Our clients achieve up to 3x higher ROI and 3x faster time-to-hire, with some partnerships spanning 10+ years.
-
-Work with AgileEngine your way. Our flexible engagement models include staff augmentation and end-to-end product delivery, depending on your needs — ensuring faster scaling, seamless collaboration, and AI-enhanced productivity.
-
-What we offer:
-• Custom software development – scalable web, mobile, and backend solutions.
-• AI & data solutions – GenAI, ML, and analytics for faster, smarter decisions.
-• Design solutions – UX/UI consultancy and product design that wows users.
-• Quality solutions – QA automation and testing for flawless delivery.
-
-Our impact speaks for itself. AgileEngine has been listed on the Inc. 5000 for nine consecutive years, named among the Top 100 Software Development Companies of 2025 by Techreviewer, and recognized by Clutch as a Top Machine Learning Company. 
-
-Ready to build something exceptional? Schedule a free discovery call with our team!",https://co.linkedin.com/jobs/view/mid-level-sdet-engineer-id100771-at-agileengine-4502124949,2027-03-19,"60.000,00 US$
- -
- 80.000,00 US$"
