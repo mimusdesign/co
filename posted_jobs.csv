@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Senior LLM Engineer (Remote, Manizales)",Full-time,,1 - 2 Years,Colombia,Advertising Services,2026-12-18,2027-03-21,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Senior LLM Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://co.linkedin.com/jobs/view/senior-llm-engineer-remote-manizales-at-blacksmith-agency-4504518683,2027-03-21,"6.000.000,00 COP
+ -
+ 8.000.000,00 COP"
 Director Técnico Científico,Full-time,Master's Degree,,"Barranquilla, Atlántico, Colombia",Administration & Operations,2026-08-07,2027-03-21,"💚💙¡En CITISALUD estamos buscando nuestro próximo DIRECTOR(A) TÉCNICO-CIENTÍFICO(A)! En CITISALUD nos mueve brindar un servicio humano y seguro. Por eso, buscamos personas que, además de su experiencia y conocimiento técnico, se identifiquen con nuestra forma de hacer las cosas y se destaquen por suactitud de servicio, humanización, trabajo en equipo y comunicación asertiva.¿Cuál será su propósito? Dirigir, supervisar y garantizar la correcta ejecución de los procesos técnicos y científicos del laboratorio clínico, asegurando la calidad analítica, el cumplimiento de la normatividad vigente y de la NTC-ISO 15189: 2022, la seguridad del paciente y la excelencia diagnóstica. Asimismo, liderar el desarrollo tecnológico, la innovación del portafolio de servicios y la articulación con clientes, entes de control y aliados estratégicos, contribuyendo a la sostenibilidad técnica y científica de la organización.¿Qué buscamos? Un profesional con capacidad para liderar y movilizar equipos y procesos, con pensamiento estratégico y habilidades de planeación, análisis y toma de decisiones. Que se destaque por su orientación a la innovación diagnóstica, el desarrollo y la producción científica, la mejora continua y la gestión del riesgo. Una persona que disfrute trabajar en equipo, impulsar nuevas ideas y asumir retos en un entorno de crecimiento y transformación.🔎 Requisitos Mínimos Profesional en Bacteriología. Magíster en Ciencias Biomédicas, Genética o áreas afines. Formación complementaria en Sistemas de Gestión de Calidad y en la norma NTC-ISO 15189: 2022. Conocimientos en Resolución 3100 de 2019 y demás disposiciones aplicables al sector salud. NTC-ISO 9001: 2015, NTC-ISO 7101: 2023 y NTC-ISO 15189: 2022. Gestión de la calidad en el laboratorio clínico. Mínimo 3 años de experiencia en dirección técnico-científica de laboratorios clínicos. Esquema de vacunación completo.💙 ¿Qué puedes encontrar en CITISALUD? Formación continua. Programa de bienestar laboral. Estabilidad laboral. La oportunidad de hacer parte de una organización en crecimiento y transformación.✨ Si tienes la experiencia, el conocimiento y la visión para liderar la excelencia técnica y científica, impulsar la innovación diagnóstica y promover el desarrollo y la producción científica, ¡queremos conocerte!",citescucha@citisalud.com.co,https://co.linkedin.com/company/citisalud-laboratorio-cl%C3%ADnico,CITISALUD - Laboratorio Clínico,https://www.citisalud.com.co/static/img/reference/logo-reference.png,Healthcare,,,https://www.citisalud.com.co/,02 Tecnología e Infraestructura Contamos con un área diseñada con los más altos estándares de cali,"Somos un laboratorio clínico especializado, expertos en Biología molecular, Citometría y pruebas genéticas",https://co.linkedin.com/jobs/view/director-t%C3%A9cnico-cient%C3%ADfico-at-citisalud-laboratorio-cl%C3%ADnico-4503239611,2027-03-21,"1.750.905,00 COP
  -
  1.750.905,00 COP"
@@ -6697,11 +6733,3 @@ INNOVATE: We encourage continuous innovation with data-driven insights and cutti
 EMPOWER: By integrating agile and automated solutions, we ensure business processes are streamlined for future challenges. 
 
 We prioritize maximizing benefits, security, and efficiency in Cloud technologies for our customers. Combining expert talent, agile methodologies, and our automated tools, we offer a seamless Cloud Journey.",https://co.linkedin.com/jobs/view/erp-administrator-dynamics-365-business-central-at-myclouddoor-4502703888,2027-03-19,
-Motorizado Domiciliario,Full-time,,,"Medellín, Antioquia, Colombia",Marketing & Communications,2026-11-06,2027-03-19,"Empresa del sector logístico y de transporte se encuentra en la búsqueda de un Motorizado y/ o mensajerocon experiencia en mensajería y domicilios con alto sentido de responsabilidad y orientación al servicio. Funciones Realizar entrega y recolección de documentos y mercancía según programación. Cumplir con los tiempos establecidos en la operación. Brindar atención adecuada a clientes internos y externos. Apoyar la gestión operativa asignada. Requisitos Experiencia mínima: 2 años certificada como mensajero, domiciliario o en cargos afines. Contar con moto modelo 2020 en adelante, o sin moto y la empresa le suministra moto Estabilidad laboral comprobada en empresas anteriores. Buen servicio al cliente. Disponibilidad para horarios rotativos y fines de semana.",https://www.elitelogistica.com,https://co.linkedin.com/company/elite-logistica,Elite Logística y Rendimiento,https://www.elitelogistica.com/img/og-image.jpg,,,,https://www.elitelogistica.com/,"96 - 10 Bod 2 Bogotá, Colombia","Somos líderes en soluciones logísticas especializadas para el sector salud en Colombia. Con más de 18 años de experiencia, transformamos cada desafío logístico en una oportunidad para mejorar vidas, impulsados por la innovación, la excelencia operativa y un propósito: ser el corazón que hace latir la cadena de salud.
-
-Desde la recolección de muestras clínicas hasta el desarrollo de software logístico, combinamos nuestras 10 unidades de servicio para ofrecer soluciones 3PL personalizadas, seguras y tecnológicamente avanzadas. 
-
-Disponemos de infraestructura propia, flota equipada, cuartos fríos certificados y desarrollos digitales para trazabilidad en tiempo real.
-
-Si tu operación necesita moverse con confianza, agilidad y corazón, bienvenido a Élite.
-Phone: +57 1) 7454580 01 800",https://co.linkedin.com/jobs/view/motorizado-domiciliario-at-elite-log%C3%ADstica-y-rendimiento-4502736208,2027-03-19,
