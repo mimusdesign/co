@@ -1,4 +1,40 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+"Senior LLM Engineer (Remote, Bucaramanga)",Full-time,,1 - 2 Years,Colombia,Advertising Services,2026-12-14,2027-03-23,"Blacksmith Agency Engineering Full time, your only job Remote (Latin America and South Africa)About The Role Blacksmith Agency is building AI into every part of how we work. As Senior LLM Engineer at Blacksmith, you own and ship our internal automation roadmap: production LLM and agent systems that real people on our team use every day. This is a builder role, not research. You will not train models. We hire engineers who have already shipped an LLM system to production and can walk us through it in detail: what it did, how it was built, what broke and what they changed. This is a full-time seat and it has to be your only job. What You Will Build Agents and workflows with tool use and function calling on Anthropic and Open AI, with a framework or plain APIs. Evals that prove a change made things better, and guardrails that stop a model taking a wrong or unsafe action. Integrations connecting Word Press, Figma, Google Workspace, Slack and our internal systems, including MCP servers. Internal tools that take measurable hours off delivery, sales operations and project management. What You Bring 2+ years building production software in Python or Type Script / Node. js. At least one LLM or agent system you built yourself that ran in production with real users. Hands-on tool use, evals and failure handling: validating model output, retries, human approval. REST APIs, webhooks and cloud deployment. Strong spoken English. You will talk through technical decisions on live calls with a US team. Not a fit if You freelance or contract for other clients and would keep them alongside this job. Your LLM work is demos, tutorials or chat prompting, or your focus is model training and research. How To Apply Apply in two minutes at the link, then take a short 6 minute Predictive Index assessment with the same email. Qualified applicants then do a recorded interview in English about systems they have shipped.",https://blacksmith.agency/careers,https://www.linkedin.com/company/blacksmith-agency,Blacksmith Agency,https://media.licdn.com/dms/image/v2/C560BAQHOt-B82sskLQ/company-logo_200_200/company-logo_200_200/0/1631330600833?e=2147483647&v=beta&t=-fcFdySzFHgVXiuKYFzwRBcjT08NMBZrsKT7egzCov4,Advertising Services,2011,Privately Held,https://blacksmith.agency,"Phoenix, AZ","Blacksmith Agency is a digital growth partner for companies that want predictable, measurable revenue from their website and marketing channels.
+
+We help leadership teams replace fragmented marketing efforts with a disciplined, data driven system that supports real business growth.
+
+Our work sits at the intersection of:
+• Website strategy, design, and development
+• Search engine optimization built for long term compounding growth
+• Paid media tied directly to cost per acquisition and revenue
+• Analytics and reporting leadership can trust
+
+We are often brought in when:
+• A website redesign is overdue and revenue performance matters
+• SEO or PPC spend lacks accountability or clarity
+• Marketing data is inconsistent, incomplete, or unreliable
+• Internal teams need a strong external partner, not another vendor
+
+How we work:
+• Strategy before execution
+• Clear ownership and accountability
+• Fewer tools, cleaner data
+• Decisions driven by evidence, not opinions
+
+Who we work best with:
+• Teams focused on long term ROI over short term tactics
+
+Blacksmith Agency is intentionally selective.
+We are not built for churn, volume, or vanity metrics.
+
+If you are looking for:
+• A website that supports revenue, not just branding
+• Marketing channels that work together, not in silos
+• Clear answers to where growth is coming from and why
+
+That is the work we do.",https://co.linkedin.com/jobs/view/senior-llm-engineer-remote-bucaramanga-at-blacksmith-agency-4505439599,2027-03-23,"100.000,00 US$
+ -
+ 150.000,00 US$"
 Cloud Security Architect - Remote Work | REF313277,Full-time,,6 - 10 Years,Colombia,IT Services and IT Consulting,2026-11-26,2027-03-23,"At Baires Dev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley. Our diverse 4, 000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide. When you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success. Cloud Security Architect at Baires Dev In this role, you'll design the security architecture for cloud environments across AWS, Azure, and GCP, defining reference architectures and the controls that meet compliance requirements. You'll review high-impact designs and set the roadmap for cloud security tooling. This is a chance to balance risk, cost, and delivery alongside leadership. What You'll Do Design the security architecture for cloud environments across one or more providers. Define reference architectures, identity and network security models, and encryption and logging standards. Define the controls needed to meet compliance requirements. Review high-impact designs. Set the roadmap for cloud security tooling. Work with leadership to balance risk, cost, and delivery. What We Are Looking For 8+ years of experience in IT or security, including 4+ years in cloud security. Deep expertise in one major cloud and working knowledge of another. Proficiency in zero trust, identity, and network security architecture. Knowledge of compliance frameworks, such as ISO 27001, SOC 2, PCI DSS, and NIST. Certification such as AWS Security Specialty, SC-100, GCP Security Engineer, or CCSP. Advanced proficiency in English. How we do make your work (and your life) easier: 100% remote work (from anywhere). Excellent compensation in USD or your local currency if preferred Hardware and software setup for you to work from home. Flexible hours: create your own schedule. Paid parental leaves, vacations, and national holidays. Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent. Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities. Join a global team where your unique talents can truly thrive and make a significant impact! Apply now!",https://www.bairesdev.com/careers,https://www.linkedin.com/company/bairesdev,BairesDev,https://media.licdn.com/dms/image/v2/D4E0BAQGNvQASzrdL_w/company-logo_200_200/company-logo_200_200/0/1687874736484/bairesdev_logo?e=2147483647&v=beta&t=1x4m_AFUqlUMZRbye1rU_IE4xDg5VLZsJ8HB0tg4Svk,IT Services and IT Consulting,2009,Privately Held,https://www.bairesdev.com/,"San Francisco, California","BairesDev is your expert partner, working alongside you to build high-quality software — AI for the speed, top 1% engineers for the precision.
 
 We mean ""top 1%"" literally: we receive more than 2 million applications a year and hire fewer than 1% of them. That is the standard every engineer on your team has met — 4,000+ senior engineers across the Americas and the Caribbean, in 50 countries, working in your time zone.
@@ -6707,18 +6743,3 @@ Disclaimer: The content provided by Plutus21 (and affiliates) is for information
 Full Disclaimers: https://plutus21.com/legal/public-communications-disclaimers",https://co.linkedin.com/jobs/view/gtm-engineer-at-plutus21-partners-4502308096,2027-03-19,"162.000,00 US$
  -
  162.000,00 US$"
-Accounts Payable Coordinator,Full-time,,,"Bogotá, Distrito Capital, Colombia","Technology, Information and Internet",2026-12-16,2027-03-19,"Non-bilingual candidates won't be considered for this position. Position Summary: The Accounts Payable Coordinador will oversee daily Accounts Payable operations at our delivery location, ensuring efficient service delivery, team performance, and compliance with established deadlines and service-level agreements (SLAs). This role combines hands-on accounting and systems expertise with team leadership, process optimization, and cross-functional collaboration. Key Responsibilities: Lead and support daily Accounts Payable operations, ensuring proper workload distribution and operational coverage. Supervise invoice processing, payment operations, reconciliations, Travel & Expense (T&E), and vendor maintenance. Monitor team performance, service levels, deadlines, and operational KPIs. Coordinate daily activities, resolve operational issues, and escalate risks when necessary. Ensure accurate and timely processing of invoices, payments, and reconciliations. Work with Coupa administrators, IT, and other stakeholders to troubleshoot system issues and improve processes. Develop team capabilities through coaching, guidance, and continuous feedback. Ensure compliance with Business Requirements Documents (BRDs), SLAs, banking requirements, and month-end closing deadlines. Requirements: Strong experience in Accounts Payable (AP) operations. Previous experience leading or supervising accounting or finance teams. B 2-C 1 English level proficiency. Knowledge of invoice processing, payment management, account reconciliations, and vendor maintenance. Familiarity with Coupa, ERP systems, and Treasury platforms.",https://www.leangroup.com/?utm_source=linkedin&utm_medium=LinkedIn+LSG&utm_campaign=SM+Accounts/careers,https://www.linkedin.com/company/lean-solutions-g,Lean Solutions Group,https://media.licdn.com/dms/image/v2/D4E0BAQF61L6A4Wz2fQ/company-logo_200_200/B4EZoBy.bNGYAI-/0/1760966731774/lean_solutions_g_logo?e=2147483647&v=beta&t=tHvyJVDSXouQK5rosVo8v9EY-2T0o79OxR3-3ohfUSM,"Technology, Information and Internet",,Privately Held,https://www.leangroup.com/?utm_source=linkedin&utm_medium=LinkedIn+LSG&utm_campaign=SM+Accounts,"Coral Springs , FL","Lean Solutions Group | Human Experts + AI. Built for Better Business Outcomes.
-
-Lean Solutions Group helps businesses scale smarter by combining specialized talent, industry expertise, and AI technology to drive more operational efficiencies, improve performance, and deliver measurable results.
-
-From our beginning as a trusted partner to U.S. transportation and logistics companies, Lean Solutions Group has built its reputation providing skilled teams with deep industry knowledge. Today, with over 13,000 professionals across six countries, we support more than 600 clients across transportation and logistics, supply chain, technology, and other industries.
-
-At the center of our business is our Experts in the Loop framework, which brings together human expertise, proven processes, and AI as one connected system. We understand the industries and workflows our experts support, while AI enhances their capabilities, accelerates execution, and helps organizations scale effortlessly.
-
-From building specialized teams to transforming complex operations, we help businesses move beyond traditional outsourcing and unlock new levels of efficiency, flexibility, and growth.
-
-Stretch What's Possible with Lean Solutions Group.
-
-Human expertise. AI technology. Measurable outcomes.",https://co.linkedin.com/jobs/view/accounts-payable-coordinator-at-lean-solutions-group-4503258696,2027-03-19,"3.318.400,00 COP
- -
- 3.318.400,00 COP"
